@@ -1,0 +1,8 @@
+<div class="card" appCardsStyle>
+    <div class="card-header">{{ product.name }}</div>
+    <img [src]="product.imageUrl" alt="img" class="img-card-top p-2 border" style="height: 220px;"/>
+
+    <div class="btn btn-primary" style="width: 100%" (click)="onDetailsPage()">Details</div>
+    <div class="card-footer text-success text-center">${{ product.price }}</div>
+  </div>
+  
